@@ -1,0 +1,35 @@
+chmod +x create_backend.sh
+./create_backend.sh
+
+=== Python Backend Project Generator (Professional) ===
+Enter project name: sms_api
+Confirm 'sms_api'? (y/n): y
+Project 'sms_api' created successfully.
+
+Run the backend in dev mode:
+cd sms_api && uvicorn src.main:app --reload
+
+
+sms_api/
+│── src/
+│   ├── api/
+│   │   ├── routes/
+│   │   ├── models/
+│   │   ├── controllers/
+│   │   └── __init__.py
+│   ├── core/
+│   ├── services/
+│   ├── main.py
+│   └── __init__.py
+│
+├── config/
+│   └── settings.yaml
+│
+├── tests/
+│   └── test_health.py
+│
+├── requirements.txt
+└── Dockerfile
+
+
+
